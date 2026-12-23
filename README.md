@@ -12,75 +12,101 @@
 
 ###
 
-## 🧩 Sobre
+## 🧩 About
 
 ```csharp
 var kayque = new Developer
 {
-    Role        = "Backend Developer .NET | APIs for finance, CNAB and applied AI",
-    Location    = "Osasco, São Paulo — Brasil",
+    Role        = "Backend Developer .NET",
+    Location    = "Osasco, São Paulo — Brazil",
     DailyStack  = new[] { "C#", ".NET 10", "ASP.NET Core", "PostgreSQL", "SQL Server", "Redis" },
     AlsoBuilds  = new[] { "TypeScript", "React", "Next.js", "Python", "FastAPI", "Go" },
-    Focus       = "Clean APIs, well-modelled data, and working product — backend for finance, receivables, CNAB 240/400, and MCP",
+    Focus       = "Clean APIs, well-modelled data, and working product"
 };
 ```
 
-- 💼 No dia a dia construindo aplicações com **C# / .NET 10**, **ASP.NET Core**, **PostgreSQL**, **SQL Server** e **Redis**
-- 🛠️ Background — started in collections operations before coding for it, automated spreadsheet calculations, now builds the APIs and screens that replaced that work
-- 🚀 Projetos pessoais fullstack com **Next.js + TypeScript**
-- 📚 Sempre estudando arquitetura, boas práticas e o que faz o software durar
+- 💼 Building applications every day with **C# / .NET 10**, **ASP.NET Core**, **PostgreSQL**, **SQL Server** and **Redis**
+- 🛠️ Background: started in collections operations before coding for it, automated spreadsheet calculations, and now builds the APIs and screens that replaced that work
+- 🚀 Personal full-stack projects with **Next.js + TypeScript**
+- 📚 Always studying architecture, good practices and what makes software last
 
-###
+---
+
+## What I build
+
+- APIs in C#/.NET for receivables, bank reconciliation and CNAB 240/400
+- An MCP server in C# that lets an AI agent query calculations, with HMAC auth, access control and rate limiting
+- Document transcription with OCR, for search and AI use
+- Dashboards in React and Next.js, with tests, CI/CD and Docker
+
+---
 
 ## 🛠️ Tech Stack
 
-**Backend principal**
+**Main backend**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="42" alt="C#" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="42" alt=".NET" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="42" alt="SQL Server" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="42" alt="ASP.NET" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="42" alt="PostgreSQL" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="42" alt="Redis" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="42" alt="csharp" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="42" alt="dotnetcore" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="42" alt="microsoftsqlserver" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="42" alt="dot-net" />
 </p>
 
 **Frontend & Web**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="42" alt="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="42" alt="React" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="42" alt="Next.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="42" alt="Tailwind" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="42" alt="typescript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="javascript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="42" alt="react" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="42" alt="nextjs" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="42" alt="tailwindcss" />
 </p>
 
-**Outras linguagens & ferramentas**
+**Databases & Cache**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="42" alt="FastAPI" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="42" alt="Go" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="Python" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="42" alt="Docker" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="42" alt="postgresql" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="42" alt="redis" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="42" alt="sqlite" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="42" alt="mysql" />
 </p>
 
-###
+**DevOps & Tools**
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="42" alt="docker" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="git" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="42" alt="github" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="42" alt="postman" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="42" alt="vscode" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="42" alt="visualstudio" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="42" alt="linux" />
+</p>
+
+**Other languages & tools**
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="42" alt="go" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="42" alt="java" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="42" alt="amazonwebservices" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="42" alt="fastapi" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nats/nats-original.svg" height="42" alt="nats" />
+</p>
+
+---
+
 **Learning** (not professional experience): Java (learning), AWS (college only)
+
 **Real-project tools:** NATS (used at work)
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kayquesanmartin&show_icons=true&theme=dracula&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kayquesanmartin&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=kayquesanmartin&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=true&bg_color=00000000" height="165" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=kayquesanmartin&layout=compact&langs_count=8&theme=dracula&hide_border=true&bg_color=00000000" height="165" alt="top langs" />
-
-<img src="https://streak-stats.demolab.com?user=kayquesanmartin&theme=dracula&hide_border=true&background=00000000" height="165" alt="streak" />
-
-</div>
-
-###
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=BD93F9&height=120&section=footer" width="100%" alt="footer" />
-
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kayquesanmartin&theme=dracula&hide_border=true" alt="Activity Graph" width="100%" />
+</p>
