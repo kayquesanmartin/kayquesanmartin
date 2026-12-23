@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=BD93F9&height=180&section=header&text=Kayque%20Sanmartin&fontColor=F8F8F2&fontSize=42&animation=fadeIn&fontAlignY=32" width="100%" alt="header" />
 
-### Fullstack Developer · Osasco — SP 🇧🇷
+### Backend Developer .NET | APIs for finance, CNAB and applied AI · Osasco — SP 🇧🇷
 
 <a href="https://www.linkedin.com/in/kayque-sanmartin/" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="32" alt="linkedin" /></a>
 <a href="https://www.instagram.com/kayque.oz" target="_blank"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="32" alt="instagram" /></a>
@@ -17,16 +17,16 @@
 ```csharp
 var kayque = new Developer
 {
-    Role        = "Fullstack Developer",
+    Role        = "Backend Developer .NET | APIs for finance, CNAB and applied AI",
     Location    = "Osasco, São Paulo — Brasil",
-    DailyStack  = new[] { "C#", ".NET", "SQL Server" },
-    AlsoBuilds  = new[] { "TypeScript", "Next.js", "Go", "Java" },
-    Focus       = "APIs limpas, dados bem modelados e produto que funciona",
+    DailyStack  = new[] { "C#", ".NET 10", "ASP.NET Core", "PostgreSQL", "SQL Server", "Redis" },
+    AlsoBuilds  = new[] { "TypeScript", "React", "Next.js", "Python", "FastAPI", "Go" },
+    Focus       = "Clean APIs, well-modelled data, and working product — backend for finance, receivables, CNAB 240/400, and MCP",
 };
 ```
 
-- 💼 No dia a dia construindo aplicações com **C# / .NET** e **SQL Server**
-- 🛠️ Background — já entreguei em Java/Spring, Python, Go e TypeScript
+- 💼 No dia a dia construindo aplicações com **C# / .NET 10**, **ASP.NET Core**, **PostgreSQL**, **SQL Server** e **Redis**
+- 🛠️ Background — started in collections operations before coding for it, automated spreadsheet calculations, now builds the APIs and screens that replaced that work
 - 🚀 Projetos pessoais fullstack com **Next.js + TypeScript**
 - 📚 Sempre estudando arquitetura, boas práticas e o que faz o software durar
 
@@ -40,7 +40,7 @@ var kayque = new Developer
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="42" alt="C#" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="42" alt=".NET" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="42" alt="SQL Server" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="42" alt="ASP.NET" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="42" alt="ASP.NET" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="42" alt="PostgreSQL" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="42" alt="Redis" />
 </p>
 
 **Frontend & Web**
@@ -56,15 +56,15 @@ var kayque = new Developer
 **Outras linguagens & ferramentas**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="42" alt="Java" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="42" alt="Spring" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="42" alt="Go" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="42" alt="FastAPI" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="42" alt="Go" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="Python" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="42" alt="Docker" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" />
 </p>
 
 ###
+**Learning** (not professional experience): Java (learning), AWS (college only)
+**Real-project tools:** NATS (used at work)
 
 ## 📊 GitHub Stats
 
